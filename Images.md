@@ -1,1 +1,0 @@
-![Movie 1 Poster](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ign.com%2Farticles%2Fgodzilla-x-kong-the-new-empire-review&psig=AOvVaw3Qji1KsOYwo9buAAFK070F&ust=1715589355182000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCNDdu8Pah4YDFQAAAAAdAAAAABAE)Welcome to the Warner-Bros-3 wiki!
